@@ -1,0 +1,264 @@
+body{
+    background-color: hsl(214, 17%, 92%);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    font-size: 13px;
+    column-gap: 1em;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.left, .right{
+    margin: 10% 0;
+}
+.left{
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 2em;
+    align-content: flex-start;
+    height: 60%;
+    row-gap: 2em;
+}
+.first{
+    width: 65%;
+    background-color: hsl(263, 55%, 52%);
+    padding: 1% 2%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 25em;
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 0;
+    align-items: center;
+}
+.first .img{
+    border-radius: 50%;
+    border: 3px solid hsl(264, 82%, 80%);
+}
+span{
+    color: hsl(0, 0%, 81%);
+    margin-left: 20px;
+}
+p:first-of-type{
+    color: hsl(214, 17%, 92%);
+    font-size: 15px;
+    font-weight: 700;
+}
+.first p:nth-of-type(2){
+    color: hsl(0, 0%, 81%);
+}
+
+.second{
+    background-color: hsl(217, 19%, 35%);
+    padding: 1% 2%;
+    border-radius: 10px;
+    width: 30%;
+    box-sizing: border-box;
+    height: 25em;
+}
+.second .img{
+    border-radius: 50%;
+    border: 3px solid hsl(224, 10%, 45%);
+}
+.second p:nth-of-type(2){
+    color: hsl(0, 0%, 81%);
+}
+
+.third{
+    width: 30%;
+    background-color: hsl(0, 0%, 100%);
+    padding: 1% 2%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 25em;
+}
+.third .img{
+    border-radius: 50%;
+    border: 3px solid hsl(224, 10%, 45%);
+}
+.third span{
+    color: hsl(224, 10%, 45%);
+    margin-left: 20px;
+}
+.third p{
+    color: hsl(217, 19%, 35%);
+}
+.third p:nth-of-type(2){
+    color: hsl(224, 10%, 45%);
+}
+
+.fourth{
+    width: 65%;
+    background-color: hsl(219, 29%, 14%);
+    padding: 1% 2%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 25em;
+}
+.fourth .img{
+    border-radius: 50%;
+    border: 3px solid hsl(264, 82%, 80%);;
+}
+.fourth p:nth-of-type(2){
+    color: hsl(0, 0%, 81%);
+}
+
+.right{
+    width: 20%;
+    background-color: hsl(0, 0%, 100%);
+    padding: 1% 2%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 52em
+}
+.right .img{
+    border-radius: 50%;
+    border: 1px solid hsl(224, 10%, 45%);
+}
+.right span{
+    color: hsl(224, 10%, 45%)
+}
+.right p{
+    color: hsl(217, 19%, 35%);
+}
+.right p:nth-of-type(2){
+    color: hsl(224, 10%, 45%)
+}
+
+@media(max-width: 800px){
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 13px;
+        column-gap: 0em;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    
+    .left{
+        width: 90%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        column-gap: 2em;
+        align-items: center;
+        height: fit-content;
+        row-gap: 2em;
+        margin: 10% 0 0 0;
+    }
+    .first{
+        width: 100%;
+        background-color: hsl(263, 55%, 52%);
+        padding: 15px;
+        border-radius: 10px;
+        box-sizing: border-box;
+        height: fit-content;
+    }
+    .head{
+        display: flex;
+        flex-direction: row;
+        margin: 20px 0;
+        align-items: center;
+    }
+    .first .img{
+        border-radius: 50%;
+        border: 3px solid hsl(264, 82%, 80%);
+    }
+    span{
+        color: hsl(0, 0%, 81%);
+        margin-left: 20px;
+    }
+    p:first-of-type{
+        color: hsl(214, 17%, 92%);
+        font-size: 15px;
+        font-weight: 700;
+    }
+    .first p:nth-of-type(2){
+        color: hsl(0, 0%, 81%);
+    }
+
+    .second{
+        background-color: hsl(217, 19%, 35%);
+        padding: 15px;
+        border-radius: 10px;
+        width: 100%;
+        box-sizing: border-box;
+        height: fit-content;
+    }
+    .second .img{
+        border-radius: 50%;
+        border: 3px solid hsl(224, 10%, 45%);
+    }
+    .second p:nth-of-type(2){
+        color: hsl(0, 0%, 81%);
+    }
+    .third{
+        width: 100%;
+        background-color: hsl(0, 0%, 100%);
+        padding: 15px;
+        border-radius: 10px;
+        box-sizing: border-box;
+        height: fit-content;
+    }
+    .third .img{
+        border-radius: 50%;
+        border: 3px solid hsl(224, 10%, 45%);
+    }
+    .third span{
+        color: hsl(224, 10%, 45%);
+        margin-left: 20px;
+    }
+    .third p{
+        color: hsl(217, 19%, 35%);
+    }
+    .third p:nth-of-type(2){
+        color: hsl(224, 10%, 45%);
+    }
+
+    .fourth{
+        width: 100%;
+        background-color: hsl(219, 29%, 14%);
+        padding: 15px;
+        border-radius: 10px;
+        box-sizing: border-box;
+        height: fit-content;
+    }
+    .fourth .img{
+        border-radius: 50%;
+        border: 3px solid hsl(264, 82%, 80%);;
+    }
+    .fourth p:nth-of-type(2){
+        color: hsl(0, 0%, 81%);
+    }
+
+    .right{
+        width: 90%;
+        background-color: hsl(0, 0%, 100%);
+        padding: 15px;
+        border-radius: 10px;
+        box-sizing: border-box;
+        height: fit-content;
+        margin-top: 2em
+    }
+    .right .img{
+        border-radius: 50%;
+        border: 1px solid hsl(224, 10%, 45%);
+    }
+    .right span{
+        color: hsl(224, 10%, 45%)
+    }
+    .right p{
+        color: hsl(217, 19%, 35%);
+    }
+    .right p:nth-of-type(2){
+        color: hsl(224, 10%, 45%)
+    }
+}
